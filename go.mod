@@ -3,7 +3,7 @@ module github.com/flowexec/vault
 go 1.26.0
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/gofrs/flock v0.13.1
 	github.com/jahvon/expression v0.1.4
 	github.com/zalando/go-keyring v0.2.8
